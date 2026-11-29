@@ -1,0 +1,8 @@
+# Compiled Java files
+*.class
+
+# IDE folders
+.vscode/
+.idea/
+out/
+*.iml
